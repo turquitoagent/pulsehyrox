@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="es-AR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — Tu entrenamiento</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#B9E82E',
+        'on-primary': '#3E5200',
+        'primary-container': '#A1CE03',
+        'on-primary-container': '#304000',
+        'secondary': '#EAE957',
+        'on-secondary': '#555500',
+        'secondary-container': '#626200',
+        'on-secondary-container': '#FFFE7F',
+        'tertiary': '#FFEFA0',
+        'on-tertiary': '#655800',
+        'error': '#FF7351',
+        'on-error': '#450900',
+        'background': '#0D0F0C',
+        'on-background': '#FDFCF7',
+        'surface': '#0D0F0C',
+        'surface-dim': '#0D0F0C',
+        'surface-bright': '#2A2D28',
+        'surface-container-lowest': '#000000',
+        'surface-container-low': '#121411',
+        'surface-container': '#181A17',
+        'surface-container-high': '#1E201C',
+        'surface-container-highest': '#242722',
+        'on-surface': '#FDFCF7',
+        'surface-variant': '#242722',
+        'on-surface-variant': '#ABABA7',
+        'outline': '#757672',
+        'outline-variant': '#474845',
+        'inverse-surface': '#FAFAF4',
+        'inverse-on-surface': '#545652',
+        'inverse-primary': '#4F6700',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Racing Sans One"', 'sans-serif'],
+        'headline': ['"Racing Sans One"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between pb-36" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex items-center justify-between">
+      <div class="flex items-center gap-gutter-sm">
+        <a href="../home-pa-logo-minimal/HomePaLogoMinimal.html" aria-label="Volver al inicio" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant text-on-surface transition-colors duration-state-change hover:bg-surface-bright">
+          <span class="material-symbols-outlined">arrow_back</span>
+        </a>
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface-container border border-outline-variant text-primary">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.5 8.5L5.5 5C4.5 7.5 4.2 10.5 5.2 13.5C6.2 16.8 8.8 19 12 19C15.2 19 17.8 16.8 18.8 13.5C19.8 10.5 19.5 7.5 18.5 5L16.5 8.5C15.1 7.8 13.6 7.5 12 7.5C10.4 7.5 8.9 7.8 7.5 8.5Z"></path>
+              <circle cx="9.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+              <circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+              <path d="M10.8 15L12 16.2L13.2 15"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-tight text-on-surface">PULSE</span>
+        </div>
+      </div>
+      <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface-variant">MODO HYROX</span>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+
+      <!-- Headline & Focus Tags -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">SESIÓN: IMPULSO</span>
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Tu entrenamiento</h1>
+        <div class="flex flex-wrap items-center gap-gutter-sm">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-primary/10 text-primary border border-primary/30">Cuerpo completo</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-on-surface">Intensidad moderada</span>
+        </div>
+      </section>
+
+      <!-- Large Numerical Summary Indicators -->
+      <section class="grid grid-cols-3 gap-gutter-sm items-stretch" aria-label="Resumen del entrenamiento">
+        <article class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col justify-between gap-gutter-xs h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">DISTANCIA</span>
+          <div class="flex items-baseline gap-gutter-xs">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-primary tabular-nums">2</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">km</span>
+          </div>
+        </article>
+        <article class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col justify-between gap-gutter-xs h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ESTACIONES</span>
+          <div class="flex items-baseline gap-gutter-xs">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">4</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">zonas</span>
+          </div>
+        </article>
+        <article class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col justify-between gap-gutter-xs h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">DURACIÓN</span>
+          <div class="flex items-baseline gap-gutter-xs">
+            <span data-design-text-token="mono-lg" class="font-mono text-mono-lg text-on-surface tabular-nums">24</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">min</span>
+          </div>
+        </article>
+      </section>
+
+      <!-- Vertical Workout Timeline -->
+      <section class="flex flex-col gap-gutter-md" aria-labelledby="timeline-heading">
+        <div class="flex items-center justify-between">
+          <h2 id="timeline-heading" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Recorrido de la sesión</h2>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">10 bloques</span>
+        </div>
+
+        <ol class="flex flex-col gap-gutter-sm">
+          <!-- Warm-up -->
+          <li class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant shrink-0">
+                <span class="material-symbols-outlined">self_improvement</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Calentamiento</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Movilidad articular suave</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0">4 min</span>
+          </li>
+
+          <!-- Run 1 -->
+          <li class="p-gutter-md rounded-md bg-surface-container border border-primary flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shrink-0">
+                <span class="material-symbols-outlined">directions_run</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Carrera — 500 m</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Tramo 01 · Ritmo cómodo</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums shrink-0">500 m</span>
+          </li>
+
+          <!-- Station 1 -->
+          <li class="p-gutter-md rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-surface-container text-primary border border-outline-variant shrink-0">
+                <span class="material-symbols-outlined">fitness_center</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Estación 01 · Piernas</span>
+                <span id="ex-1-name" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Sentadillas</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 repeticiones</span>
+              </div>
+            </div>
+            <button type="button" data-station="1" class="swap-btn inline-flex items-center justify-center min-h-12 px-gutter-md rounded-full bg-surface-container border border-outline-variant text-primary font-label text-label-sm transition-colors duration-state-change hover:bg-surface-bright shrink-0">
+              <span data-design-text-token="label-sm">Cambiar</span>
+            </button>
+          </li>
+
+          <!-- Run 2 -->
+          <li class="p-gutter-md rounded-md bg-surface-container border border-primary flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shrink-0">
+                <span class="material-symbols-outlined">directions_run</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Carrera — 500 m</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Tramo 02 · Ritmo cómodo</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums shrink-0">500 m</span>
+          </li>
+
+          <!-- Station 2 -->
+          <li class="p-gutter-md rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-surface-container text-primary border border-outline-variant shrink-0">
+                <span class="material-symbols-outlined">accessibility_new</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Estación 02 · Coordinación</span>
+                <span id="ex-2-name" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Cruces de pie</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">30 seg · De pie</span>
+              </div>
+            </div>
+            <button type="button" data-station="2" class="swap-btn inline-flex items-center justify-center min-h-12 px-gutter-md rounded-full bg-surface-container border border-outline-variant text-primary font-label text-label-sm transition-colors duration-state-change hover:bg-surface-bright shrink-0">
+              <span data-design-text-token="label-sm">Cambiar</span>
+            </button>
+          </li>
+
+          <!-- Run 3 -->
+          <li class="p-gutter-md rounded-md bg-surface-container border border-primary flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shrink-0">
+                <span class="material-symbols-outlined">directions_run</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Carrera — 500 m</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Tramo 03 · Ritmo cómodo</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums shrink-0">500 m</span>
+          </li>
+
+          <!-- Station 3 -->
+          <li class="p-gutter-md rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-surface-container text-primary border border-outline-variant shrink-0">
+                <span class="material-symbols-outlined">fitness_center</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Estación 03 · Core</span>
+                <span id="ex-3-name" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Bird dog</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">10 repeticiones</span>
+              </div>
+            </div>
+            <button type="button" data-station="3" class="swap-btn inline-flex items-center justify-center min-h-12 px-gutter-md rounded-full bg-surface-container border border-outline-variant text-primary font-label text-label-sm transition-colors duration-state-change hover:bg-surface-bright shrink-0">
+              <span data-design-text-token="label-sm">Cambiar</span>
+            </button>
+          </li>
+
+          <!-- Run 4 -->
+          <li class="p-gutter-md rounded-md bg-surface-container border border-primary flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-primary text-on-primary shrink-0">
+                <span class="material-symbols-outlined">directions_run</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Carrera — 500 m</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Tramo 04 · Ritmo cómodo</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums shrink-0">500 m</span>
+          </li>
+
+          <!-- Station 4 -->
+          <li class="p-gutter-md rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-between gap-gutter-sm">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-sm bg-surface-container text-primary border border-outline-variant shrink-0">
+                <span class="material-symbols-outlined">directions_run</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Estación 04 · Cardio</span>
+                <span id="ex-4-name" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Step jacks</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">30 seg · De pie</span>
+              </div>
+            </div>
+            <button type="button" data-station="4" class="swap-btn inline-flex items-center justify-center min-h-12 px-gutter-md rounded-full bg-surface-container border border-outline-variant text-primary font-label text-label-sm transition-colors duration-state-change hover:bg-surface-bright shrink-0">
+              <span data-design-text-token="label-sm">Cambiar</span>
+            </button>
+          </li>
+
+          <!-- Cool-down -->
+          <li class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="inline-flex items-center justify-center w-10 h-10 rounded-full bg-surface-container-high text-on-surface-variant shrink-0">
+                <span class="material-symbols-outlined">air</span>
+              </span>
+              <div class="flex flex-col">
+                <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Vuelta a la calma</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Respiración y elongación</span>
+              </div>
+            </div>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant tabular-nums shrink-0">3 min</span>
+          </li>
+        </ol>
+      </section>
+
+    </main>
+
+    <!-- Fixed Bottom Action Dock -->
+    <footer class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low border-t border-outline-variant px-page-margin py-gutter-md flex flex-col gap-gutter-sm z-40">
+      <a href="../running-mode/RunningMode.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-14 px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change active:scale-95 hover:bg-primary-container">
+        <span class="material-symbols-outlined" aria-hidden="true">play_arrow</span>
+        <span data-design-text-token="label-lg">Empezar entrenamiento</span>
+      </a>
+      <a href="../home-pa-logo-minimal/HomePaLogoMinimal.html" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-12 px-gutter-lg py-gutter-sm rounded-full bg-surface-container text-on-surface-variant border border-outline-variant font-label text-label-lg transition-colors duration-state-change hover:text-on-surface">
+        <span data-design-text-token="label-lg">Editar rutina</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      var alternatives = {
+        '1': ['Sentadillas controladas', 'Estocadas hacia atrás', 'Elevación de talones'],
+        '2': ['Cruces de pie', 'Rotación de hombros', 'Marcha con brazos'],
+        '3': ['Bird dog', 'Plancha de antebrazos', 'Movilidad de cadera'],
+        '4': ['Step jacks', 'Skipping suave', 'Movilidad de tobillos']
+      };
+      var indices = { '1': 0, '2': 0, '3': 0, '4': 0 };
+
+      document.querySelectorAll('.swap-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var id = btn.getAttribute('data-station');
+          indices[id] = (indices[id] + 1) % alternatives[id].length;
+          document.getElementById('ex-' + id + '-name').textContent = alternatives[id][indices[id]];
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

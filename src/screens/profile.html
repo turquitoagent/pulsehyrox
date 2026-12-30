@@ -1,0 +1,857 @@
+<!DOCTYPE html><html lang="es-AR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — Mi perfil</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#B9E82E',
+        'on-primary': '#3E5200',
+        'primary-container': '#A1CE03',
+        'on-primary-container': '#304000',
+        'secondary': '#EAE957',
+        'on-secondary': '#555500',
+        'secondary-container': '#626200',
+        'on-secondary-container': '#FFFE7F',
+        'tertiary': '#FFEFA0',
+        'on-tertiary': '#655800',
+        'error': '#FF7351',
+        'on-error': '#450900',
+        'background': '#0D0F0C',
+        'on-background': '#FDFCF7',
+        'surface': '#0D0F0C',
+        'surface-dim': '#0D0F0C',
+        'surface-bright': '#2A2D28',
+        'surface-container-lowest': '#000000',
+        'surface-container-low': '#121411',
+        'surface-container': '#181A17',
+        'surface-container-high': '#1E201C',
+        'surface-container-highest': '#242722',
+        'on-surface': '#FDFCF7',
+        'surface-variant': '#242722',
+        'on-surface-variant': '#ABABA7',
+        'outline': '#757672',
+        'outline-variant': '#474845',
+        'inverse-surface': '#FAFAF4',
+        'inverse-on-surface': '#545652',
+        'inverse-primary': '#4F6700',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Racing Sans One"', 'sans-serif'],
+        'headline': ['"Racing Sans One"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between pb-28" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- 1. Header -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface-container border border-outline-variant text-primary">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.5 8.5L5.5 5C4.5 7.5 4.2 10.5 5.2 13.5C6.2 16.8 8.8 19 12 19C15.2 19 17.8 16.8 18.8 13.5C19.8 10.5 19.5 7.5 18.5 5L16.5 8.5C15.1 7.8 13.6 7.5 12 7.5C10.4 7.5 8.9 7.8 7.5 8.5Z"></path>
+              <circle cx="9.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+              <circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+              <path d="M10.8 15L12 16.2L13.2 15"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-tight text-on-surface">PULSE</span>
+        </div>
+      </div>
+
+      <div class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Mi perfil</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Tu entrenamiento, a tu manera.</p>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="px-page-margin flex flex-col gap-gutter-xl">
+
+      <!-- 2. Personal Information -->
+      <section class="flex flex-col gap-gutter-sm" aria-label="Información personal">
+        <article data-component-id="card-elevated" data-component-type="card" data-component-variant="elevated" class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-md">
+          <div class="flex items-center justify-between gap-gutter-md">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <div id="profile-avatar" class="w-14 h-14 rounded-full bg-primary/10 border border-primary text-primary flex items-center justify-center shrink-0">
+                <span id="profile-initials" data-design-text-token="headline-md" class="font-headline text-headline-md">AL</span>
+              </div>
+              <div class="flex flex-col gap-gutter-xs min-w-0">
+                <span id="profile-name-display" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Alex</span>
+                <span id="profile-level-display" data-design-text-token="label-sm" class="font-label text-label-sm text-primary">Intermedio</span>
+              </div>
+            </div>
+            <button id="toggle-personal-btn" type="button" aria-expanded="false" aria-controls="personal-data-panel" aria-label="Editar datos personales" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant text-on-surface transition-colors duration-state-change hover:border-primary hover:text-primary shrink-0">
+              <span class="material-symbols-outlined">edit</span>
+            </button>
+          </div>
+
+          <button id="personal-row-trigger" type="button" aria-expanded="false" aria-controls="personal-data-panel" class="w-full min-h-12 pt-gutter-sm border-t border-outline-variant flex items-center justify-between text-left">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Datos personales</span>
+            <span id="personal-chevron" class="material-symbols-outlined text-on-surface-variant transition-transform duration-state-change">expand_more</span>
+          </button>
+
+          <!-- Expandable Personal Data Editor (Reusing Onboarding Profile Fields) -->
+          <div id="personal-data-panel" hidden class="flex flex-col gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+            <div class="flex flex-col gap-gutter-xs">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Ícono (opcional)</span>
+              <div class="grid grid-cols-4 gap-gutter-sm">
+                <button type="button" data-avatar="directions_run" aria-pressed="true" class="avatar-btn min-h-12 rounded-md bg-primary/10 border border-primary text-primary flex items-center justify-center transition-colors duration-state-change">
+                  <span class="material-symbols-outlined">directions_run</span>
+                </button>
+                <button type="button" data-avatar="sprint" aria-pressed="false" class="avatar-btn min-h-12 rounded-md bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center transition-colors duration-state-change hover:text-on-surface">
+                  <span class="material-symbols-outlined">sprint</span>
+                </button>
+                <button type="button" data-avatar="park" aria-pressed="false" class="avatar-btn min-h-12 rounded-md bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center transition-colors duration-state-change hover:text-on-surface">
+                  <span class="material-symbols-outlined">park</span>
+                </button>
+                <button type="button" data-avatar="bolt" aria-pressed="false" class="avatar-btn min-h-12 rounded-md bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center transition-colors duration-state-change hover:text-on-surface">
+                  <span class="material-symbols-outlined">bolt</span>
+                </button>
+              </div>
+            </div>
+
+            <div class="flex flex-col gap-gutter-xs">
+              <label for="input-name" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Nombre</label>
+              <input id="input-name" type="text" value="Alex" class="w-full min-h-12 px-gutter-md rounded-md bg-surface-container-high border border-outline-variant text-on-surface font-body text-body-md focus:border-primary focus:ring-0">
+            </div>
+
+            <div class="p-gutter-md rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-between gap-gutter-md">
+              <div class="flex flex-col">
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Edad</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Adaptamos los límites de carga</span>
+              </div>
+              <div class="flex items-center gap-gutter-sm">
+                <button id="age-minus" type="button" aria-label="Restar un año" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border border-outline-variant text-on-surface transition-colors duration-state-change hover:bg-surface-bright">
+                  <span class="material-symbols-outlined">remove</span>
+                </button>
+                <span id="age-value" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-primary tabular-nums min-w-[2ch] text-center">14</span>
+                <button id="age-plus" type="button" aria-label="Sumar un año" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border border-outline-variant text-primary transition-colors duration-state-change hover:bg-surface-bright">
+                  <span class="material-symbols-outlined">add</span>
+                </button>
+              </div>
+            </div>
+
+            <div id="guardian-box" class="p-gutter-md rounded-md bg-surface-container-high border border-primary/40 flex flex-col gap-gutter-sm">
+              <div class="flex items-center gap-gutter-sm">
+                <span class="material-symbols-outlined text-primary">verified_user</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Permiso de adulto</span>
+              </div>
+              <label class="flex items-center gap-gutter-sm min-h-12 cursor-pointer">
+                <input id="guardian-check" type="checkbox" checked class="w-5 h-5 rounded-sm bg-surface-container border-outline-variant text-primary focus:ring-0">
+                <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Cuento con autorización para entrenar</span>
+              </label>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm">
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="input-height" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Altura (opcional)</label>
+                <div class="relative flex items-center">
+                  <input id="input-height" type="number" inputmode="numeric" value="165" class="w-full min-h-12 pl-gutter-md pr-10 rounded-md bg-surface-container-high border border-outline-variant text-on-surface font-mono text-body-md tabular-nums focus:border-primary focus:ring-0">
+                  <span data-design-text-token="label-sm" class="absolute right-gutter-md font-label text-label-sm text-on-surface-variant">cm</span>
+                </div>
+              </div>
+              <div class="flex flex-col gap-gutter-xs">
+                <label for="input-weight" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Peso (opcional)</label>
+                <div class="relative flex items-center">
+                  <input id="input-weight" type="number" inputmode="numeric" value="54" class="w-full min-h-12 pl-gutter-md pr-10 rounded-md bg-surface-container-high border border-outline-variant text-on-surface font-mono text-body-md tabular-nums focus:border-primary focus:ring-0">
+                  <span data-design-text-token="label-sm" class="absolute right-gutter-md font-label text-label-sm text-on-surface-variant">kg</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="p-gutter-sm rounded-md bg-surface-container-low border border-outline-variant flex items-start gap-gutter-sm">
+              <span class="material-symbols-outlined text-primary shrink-0">lock</span>
+              <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant text-pretty">Esta información física es opcional y privada. No se comparte ni determina tu progreso.</p>
+            </div>
+
+            <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+              <button id="cancel-personal-btn" type="button" class="min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change hover:text-primary">
+                <span data-design-text-token="label-sm">Cancelar</span>
+              </button>
+              <button id="save-personal-btn" type="button" class="min-h-12 px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-sm transition-transform duration-state-change active:scale-95 hover:bg-primary-container">
+                <span data-design-text-token="label-sm">Guardar cambios</span>
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <!-- 3. Training Preferences -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="prefs-heading">
+        <h2 id="prefs-heading" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Mis preferencias</h2>
+        <div class="rounded-md bg-surface-container border border-outline-variant divide-y divide-outline-variant">
+          <button type="button" data-pref-key="experience" class="pref-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-primary shrink-0">trending_up</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Experiencia deportiva</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <span id="val-experience" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Intermedio</span>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </div>
+          </button>
+
+          <button type="button" data-pref-key="frequency" class="pref-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-primary shrink-0">calendar_today</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Frecuencia semanal</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <span id="val-frequency" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">3 días</span>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </div>
+          </button>
+
+          <button type="button" data-pref-key="duration" class="pref-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-primary shrink-0">timer</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Duración preferida</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <span id="val-duration" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">20 a 30 min</span>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </div>
+          </button>
+
+          <button type="button" data-pref-key="focus" class="pref-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-primary shrink-0">accessibility_new</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Enfoque favorito</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <span id="val-focus" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Cuerpo completo</span>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </div>
+          </button>
+
+          <button type="button" data-pref-key="intensity" class="pref-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md min-w-0">
+              <span class="material-symbols-outlined text-primary shrink-0">bolt</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Intensidad habitual</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <span id="val-intensity" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Media</span>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </div>
+          </button>
+        </div>
+        <p data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant text-pretty">Podés cambiar tus preferencias cuando quieras.</p>
+      </section>
+
+      <!-- 4. Motivation and Notifications -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="notif-heading">
+        <h2 id="notif-heading" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Motivación y recordatorios</h2>
+        <div class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-md">
+          <label class="flex items-center justify-between gap-gutter-md min-h-12 cursor-pointer">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary">notifications</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Recordatorios de entrenamiento</span>
+            </div>
+            <span class="relative inline-flex items-center shrink-0">
+              <input id="toggle-reminders" type="checkbox" checked class="sr-only peer">
+              <span class="w-12 h-7 rounded-full bg-surface-container-highest border border-outline-variant peer-checked:bg-primary peer-checked:border-primary transition-colors duration-state-change"></span>
+              <span class="absolute left-1 w-5 h-5 rounded-full bg-on-surface-variant peer-checked:bg-on-primary peer-checked:translate-x-5 transition-transform duration-state-change"></span>
+            </span>
+          </label>
+
+          <label class="flex items-center justify-between gap-gutter-md min-h-12 cursor-pointer border-t border-outline-variant pt-gutter-md">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-primary">auto_awesome</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Mensajes de motivación</span>
+            </div>
+            <span class="relative inline-flex items-center shrink-0">
+              <input id="toggle-motivation" type="checkbox" checked class="sr-only peer">
+              <span class="w-12 h-7 rounded-full bg-surface-container-highest border border-outline-variant peer-checked:bg-primary peer-checked:border-primary transition-colors duration-state-change"></span>
+              <span class="absolute left-1 w-5 h-5 rounded-full bg-on-surface-variant peer-checked:bg-on-primary peer-checked:translate-x-5 transition-transform duration-state-change"></span>
+            </span>
+          </label>
+
+          <!-- Scheduling Controls (Hidden when reminders are off) -->
+          <div id="schedule-controls" class="flex flex-col gap-gutter-md border-t border-outline-variant pt-gutter-md">
+            <button id="time-row-btn" type="button" class="w-full min-h-12 flex items-center justify-between gap-gutter-md text-left">
+              <div class="flex items-center gap-gutter-md">
+                <span class="material-symbols-outlined text-primary">schedule</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Horario de recordatorio</span>
+              </div>
+              <div class="flex items-center gap-gutter-xs shrink-0">
+                <span id="val-reminder-time" data-design-text-token="label-sm" class="font-mono text-label-sm text-primary tabular-nums">18:00</span>
+                <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+              </div>
+            </button>
+
+            <div class="flex flex-col gap-gutter-sm">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Días de entrenamiento</span>
+              <div class="grid grid-cols-7 gap-gutter-xs">
+                <button type="button" aria-pressed="true" class="day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change">L</button>
+                <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change">M</button>
+                <button type="button" aria-pressed="true" class="day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change">X</button>
+                <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change">J</button>
+                <button type="button" aria-pressed="true" class="day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change">V</button>
+                <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change">S</button>
+                <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change">D</button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- 5. Application Settings -->
+      <section class="flex flex-col gap-gutter-sm" aria-labelledby="settings-heading">
+        <h2 id="settings-heading" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Configuración</h2>
+        <div class="rounded-md bg-surface-container border border-outline-variant divide-y divide-outline-variant">
+          <label class="w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md cursor-pointer">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant">volume_up</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Sonidos durante el entrenamiento</span>
+            </div>
+            <span class="relative inline-flex items-center shrink-0">
+              <input id="toggle-sounds" type="checkbox" checked class="sr-only peer">
+              <span class="w-12 h-7 rounded-full bg-surface-container-highest border border-outline-variant peer-checked:bg-primary peer-checked:border-primary transition-colors duration-state-change"></span>
+              <span class="absolute left-1 w-5 h-5 rounded-full bg-on-surface-variant peer-checked:bg-on-primary peer-checked:translate-x-5 transition-transform duration-state-change"></span>
+            </span>
+          </label>
+
+          <label class="w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md cursor-pointer">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant">vibration</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Vibración</span>
+            </div>
+            <span class="relative inline-flex items-center shrink-0">
+              <input id="toggle-haptics" type="checkbox" checked class="sr-only peer">
+              <span class="w-12 h-7 rounded-full bg-surface-container-highest border border-outline-variant peer-checked:bg-primary peer-checked:border-primary transition-colors duration-state-change"></span>
+              <span class="absolute left-1 w-5 h-5 rounded-full bg-on-surface-variant peer-checked:bg-on-primary peer-checked:translate-x-5 transition-transform duration-state-change"></span>
+            </span>
+          </label>
+
+          <button type="button" data-pref-key="units" class="pref-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant">straighten</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Unidades de distancia</span>
+            </div>
+            <div class="flex items-center gap-gutter-xs shrink-0">
+              <span id="val-units" data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Kilómetros</span>
+              <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+            </div>
+          </button>
+
+          <button type="button" data-info-key="privacy" class="info-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant">lock</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Privacidad y datos</span>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+          </button>
+
+          <button type="button" data-info-key="help" class="info-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant">help</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Ayuda y preguntas frecuentes</span>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+          </button>
+
+          <button type="button" data-info-key="about" class="info-row w-full min-h-14 px-gutter-md py-gutter-sm flex items-center justify-between gap-gutter-md text-left transition-colors duration-state-change hover:bg-surface-container-high">
+            <div class="flex items-center gap-gutter-md">
+              <span class="material-symbols-outlined text-on-surface-variant">info</span>
+              <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Acerca de PULSE</span>
+            </div>
+            <span class="material-symbols-outlined text-on-surface-variant">chevron_right</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- 6. Account Management -->
+      <section class="pt-gutter-md border-t border-outline-variant flex flex-col gap-gutter-sm" aria-label="Gestión de cuenta">
+        <button id="logout-btn" type="button" class="w-full min-h-12 px-gutter-md rounded-md bg-surface-container border border-outline-variant text-on-surface flex items-center justify-between transition-colors duration-state-change hover:bg-surface-container-high">
+          <span data-design-text-token="body-md" class="font-body text-body-md">Cerrar sesión</span>
+          <span class="material-symbols-outlined text-on-surface-variant">logout</span>
+        </button>
+
+        <button id="delete-account-btn" type="button" class="w-full min-h-12 px-gutter-md rounded-md bg-error/10 border border-error/40 text-error flex items-center justify-between transition-colors duration-state-change hover:bg-error/20">
+          <span data-design-text-token="body-md" class="font-body text-body-md">Eliminar mi cuenta</span>
+          <span class="material-symbols-outlined text-error">delete_outline</span>
+        </button>
+      </section>
+
+      <!-- 7. Footer -->
+      <footer class="pt-gutter-sm pb-gutter-md flex flex-col items-center gap-gutter-xs text-on-surface-variant">
+        <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M7.5 8.5L5.5 5C4.5 7.5 4.2 10.5 5.2 13.5C6.2 16.8 8.8 19 12 19C15.2 19 17.8 16.8 18.8 13.5C19.8 10.5 19.5 7.5 18.5 5L16.5 8.5C15.1 7.8 13.6 7.5 12 7.5C10.4 7.5 8.9 7.8 7.5 8.5Z"></path>
+          <circle cx="9.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+          <circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+          <path d="M10.8 15L12 16.2L13.2 15"></path>
+        </svg>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm">PULSE · Versión 1.0</span>
+      </footer>
+
+    </main>
+
+    <!-- 8. Bottom Navigation -->
+    <nav aria-label="Navegación principal" class="fixed bottom-0 left-1/2 -translate-x-1/2 w-full max-w-[390px] bg-surface-container-low border-t border-outline-variant px-gutter-md py-gutter-sm z-40">
+      <ul class="grid grid-cols-4 gap-gutter-xs">
+        <li>
+          <a href="../home-pa-logo-minimal/HomePaLogoMinimal.html" class="flex flex-col items-center justify-center min-h-[48px] gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined">home</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Inicio</span>
+          </a>
+        </li>
+        <li>
+          <a href="../workout-preview/WorkoutPreview.html" class="flex flex-col items-center justify-center min-h-[48px] gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined">sprint</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Entrenar</span>
+          </a>
+        </li>
+        <li>
+          <a href="../progress-dashboard/ProgressDashboard.html" class="flex flex-col items-center justify-center min-h-[48px] gap-gutter-xs text-on-surface-variant hover:text-on-surface">
+            <span class="material-symbols-outlined">trending_up</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Progreso</span>
+          </a>
+        </li>
+        <li>
+          <a href="#perfil" aria-current="page" class="flex flex-col items-center justify-center min-h-[48px] gap-gutter-xs text-primary">
+            <span class="material-symbols-outlined" style="font-variation-settings: &#39;FILL&#39; 1;">person</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">Perfil</span>
+          </a>
+        </li>
+      </ul>
+    </nav>
+
+  </div>
+
+  <!-- Save Confirmation Toast -->
+  <div id="save-toast" hidden role="status" aria-live="polite" class="fixed bottom-24 left-1/2 -translate-x-1/2 z-50 px-gutter-lg py-gutter-sm rounded-full bg-primary text-on-primary flex items-center gap-gutter-xs shadow-lg">
+    <span class="material-symbols-outlined text-on-primary">check</span>
+    <span data-design-text-token="label-sm" class="font-label text-label-sm">Cambios guardados</span>
+  </div>
+
+  <!-- Preference / Info / Confirm Bottom Sheet -->
+  <div id="sheet-backdrop" hidden class="fixed inset-0 z-50 bg-surface-container-lowest/80 flex items-end justify-center">
+    <div id="sheet-dialog" role="dialog" aria-modal="true" aria-labelledby="sheet-title" class="w-full max-w-[390px] rounded-t-xl bg-surface-container border-t border-outline-variant p-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between gap-gutter-md">
+        <h3 id="sheet-title" data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Editar preferencia</h3>
+        <button id="sheet-close-btn" type="button" aria-label="Cerrar" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant text-on-surface">
+          <span class="material-symbols-outlined">close</span>
+        </button>
+      </div>
+
+      <p id="sheet-description" hidden data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty"></p>
+
+      <div id="sheet-options" class="flex flex-col gap-gutter-sm"></div>
+
+      <div id="sheet-actions" class="grid grid-cols-2 gap-gutter-sm pt-gutter-xs">
+        <button id="sheet-cancel-btn" type="button" class="min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">
+          <span data-design-text-token="label-sm">Cancelar</span>
+        </button>
+        <button id="sheet-save-btn" type="button" class="min-h-12 px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-sm">
+          <span data-design-text-token="label-sm">Guardar cambios</span>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <script>
+    (function () {
+      var toastTimer = null;
+      var toastEl = document.getElementById('save-toast');
+
+      function showToast(text) {
+        toastEl.querySelector('span[data-design-text-token]').textContent = text || 'Cambios guardados';
+        toastEl.hidden = false;
+        clearTimeout(toastTimer);
+        toastTimer = setTimeout(function () {
+          toastEl.hidden = true;
+        }, 2400);
+      }
+
+      // Personal Data Expandable Section
+      var personalPanel = document.getElementById('personal-data-panel');
+      var personalChevron = document.getElementById('personal-chevron');
+      var togglePersonalBtn = document.getElementById('toggle-personal-btn');
+      var personalRowTrigger = document.getElementById('personal-row-trigger');
+
+      function setPersonalExpanded(expanded) {
+        personalPanel.hidden = !expanded;
+        togglePersonalBtn.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        personalRowTrigger.setAttribute('aria-expanded', expanded ? 'true' : 'false');
+        personalChevron.style.transform = expanded ? 'rotate(180deg)' : 'rotate(0deg)';
+      }
+
+      togglePersonalBtn.addEventListener('click', function () {
+        setPersonalExpanded(personalPanel.hidden);
+      });
+      personalRowTrigger.addEventListener('click', function () {
+        setPersonalExpanded(personalPanel.hidden);
+      });
+
+      // Age Stepper
+      var age = 14;
+      var ageEl = document.getElementById('age-value');
+      var guardianBox = document.getElementById('guardian-box');
+
+      function updateAge() {
+        ageEl.textContent = age;
+        guardianBox.hidden = age >= 16;
+      }
+
+      document.getElementById('age-minus').addEventListener('click', function () {
+        if (age > 12) { age -= 1; updateAge(); }
+      });
+      document.getElementById('age-plus').addEventListener('click', function () {
+        if (age < 25) { age += 1; updateAge(); }
+      });
+
+      // Avatar Icon Selection
+      document.querySelectorAll('.avatar-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          document.querySelectorAll('.avatar-btn').forEach(function (b) {
+            b.setAttribute('aria-pressed', 'false');
+            b.className = 'avatar-btn min-h-12 rounded-md bg-surface-container-high border border-outline-variant text-on-surface-variant flex items-center justify-center transition-colors duration-state-change hover:text-on-surface';
+          });
+          btn.setAttribute('aria-pressed', 'true');
+          btn.className = 'avatar-btn min-h-12 rounded-md bg-primary/10 border border-primary text-primary flex items-center justify-center transition-colors duration-state-change';
+        });
+      });
+
+      document.getElementById('cancel-personal-btn').addEventListener('click', function () {
+        setPersonalExpanded(false);
+      });
+
+      document.getElementById('save-personal-btn').addEventListener('click', function () {
+        var nameInput = document.getElementById('input-name').value.trim() || 'Alex';
+        document.getElementById('profile-name-display').textContent = nameInput;
+        var initials = nameInput.slice(0, 2).toUpperCase();
+        document.getElementById('profile-initials').textContent = initials;
+        setPersonalExpanded(false);
+        showToast('Cambios guardados');
+      });
+
+      // Reminders Toggle -> Hide/Show Scheduling Controls
+      var remindersToggle = document.getElementById('toggle-reminders');
+      var scheduleControls = document.getElementById('schedule-controls');
+      remindersToggle.addEventListener('change', function () {
+        scheduleControls.hidden = !remindersToggle.checked;
+        showToast('Cambios guardados');
+      });
+
+      document.getElementById('toggle-motivation').addEventListener('change', function () {
+        showToast('Cambios guardados');
+      });
+      document.getElementById('toggle-sounds').addEventListener('change', function () {
+        showToast('Cambios guardados');
+      });
+      document.getElementById('toggle-haptics').addEventListener('change', function () {
+        showToast('Cambios guardados');
+      });
+
+      // Training Days Toggle
+      document.querySelectorAll('.day-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var active = btn.getAttribute('aria-pressed') === 'true';
+          btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+          btn.className = active
+            ? 'day-btn min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change'
+            : 'day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm transition-colors duration-state-change';
+        });
+      });
+
+      // Bottom Sheet System
+      var backdrop = document.getElementById('sheet-backdrop');
+      var sheetTitle = document.getElementById('sheet-title');
+      var sheetDesc = document.getElementById('sheet-description');
+      var sheetOptions = document.getElementById('sheet-options');
+      var sheetActions = document.getElementById('sheet-actions');
+      var sheetCancelBtn = document.getElementById('sheet-cancel-btn');
+      var sheetSaveBtn = document.getElementById('sheet-save-btn');
+      var activeSheetKey = null;
+      var pendingValue = null;
+
+      var prefConfigs = {
+        experience: {
+          title: 'Experiencia deportiva',
+          targetId: 'val-experience',
+          secondaryId: 'profile-level-display',
+          options: [
+            { value: 'Principiante', label: 'Principiante — Estoy empezando' },
+            { value: 'Intermedio', label: 'Intermedio — Corro de vez en cuando' },
+            { value: 'Avanzado', label: 'Avanzado — Corro habitualmente' }
+          ]
+        },
+        frequency: {
+          title: 'Frecuencia semanal',
+          targetId: 'val-frequency',
+          options: [
+            { value: '2 días', label: '2 días por semana' },
+            { value: '3 días', label: '3 días por semana' },
+            { value: '4 días', label: '4 días por semana' },
+            { value: '5 días', label: '5 días por semana' }
+          ]
+        },
+        duration: {
+          title: 'Duración preferida',
+          targetId: 'val-duration',
+          options: [
+            { value: '15 a 20 min', label: '15 a 20 min' },
+            { value: '20 a 30 min', label: '20 a 30 min' },
+            { value: '30 a 40 min', label: '30 a 40 min' }
+          ]
+        },
+        focus: {
+          title: 'Enfoque favorito',
+          targetId: 'val-focus',
+          options: [
+            { value: 'Cuerpo completo', label: 'Cuerpo completo' },
+            { value: 'Piernas', label: 'Piernas' },
+            { value: 'Core', label: 'Core' },
+            { value: 'Tren superior', label: 'Tren superior' },
+            { value: 'Cardio', label: 'Cardio' },
+            { value: 'Movilidad', label: 'Movilidad' }
+          ]
+        },
+        intensity: {
+          title: 'Intensidad habitual',
+          targetId: 'val-intensity',
+          options: [
+            { value: 'Suave', label: 'Suave — Ritmo cómodo y continuo' },
+            { value: 'Media', label: 'Media — Desafío equilibrado' },
+            { value: 'Alta', label: 'Alta — Intervalos más exigentes' }
+          ]
+        },
+        time: {
+          title: 'Horario de recordatorio',
+          targetId: 'val-reminder-time',
+          options: [
+            { value: '08:00', label: '08:00' },
+            { value: '16:00', label: '16:00' },
+            { value: '18:00', label: '18:00' },
+            { value: '19:00', label: '19:00' }
+          ]
+        },
+        units: {
+          title: 'Unidades de distancia',
+          targetId: 'val-units',
+          options: [
+            { value: 'Kilómetros', label: 'Kilómetros (km / m)' },
+            { value: 'Millas', label: 'Millas (mi)' }
+          ]
+        }
+      };
+
+      var infoConfigs = {
+        privacy: {
+          title: 'Privacidad y datos',
+          body: 'Tus datos personales y preferencias se guardan únicamente para adaptar tus entrenamientos. No compartimos información con terceros ni usamos métricas corporales para evaluar tu progreso.'
+        },
+        help: {
+          title: 'Ayuda y preguntas frecuentes',
+          body: 'Todas las sesiones de PULSE son 100% con peso corporal y se adaptan a tu edad y energía del día. Podés pausar, extender tu descanso o cambiar el enfoque en cualquier momento.'
+        },
+        about: {
+          title: 'Acerca de PULSE',
+          body: 'PULSE · Versión 1.0. Entrenamiento híbrido al aire libre diseñado para desarrollar resistencia, fuerza funcional, coordinación y disfrute del movimiento.'
+        }
+      };
+
+      function closeSheet() {
+        backdrop.hidden = true;
+        activeSheetKey = null;
+        pendingValue = null;
+      }
+
+      function renderPrefOptions(cfg, currentValue) {
+        sheetOptions.innerHTML = '';
+        cfg.options.forEach(function (opt) {
+          var isSelected = opt.value === currentValue;
+          var btn = document.createElement('button');
+          btn.type = 'button';
+          btn.setAttribute('aria-pressed', isSelected ? 'true' : 'false');
+          btn.className = isSelected
+            ? 'w-full min-h-12 px-gutter-md py-gutter-sm rounded-md bg-primary/10 border border-primary text-on-surface flex items-center justify-between text-left'
+            : 'w-full min-h-12 px-gutter-md py-gutter-sm rounded-md bg-surface-container-high border border-outline-variant text-on-surface flex items-center justify-between text-left';
+
+          var labelSpan = document.createElement('span');
+          labelSpan.className = 'font-body text-body-md';
+          labelSpan.textContent = opt.label;
+
+          var iconSpan = document.createElement('span');
+          iconSpan.className = isSelected ? 'material-symbols-outlined text-primary' : 'material-symbols-outlined text-on-surface-variant';
+          iconSpan.textContent = isSelected ? 'check_circle' : 'radio_button_unchecked';
+          if (isSelected) {
+            iconSpan.style.fontVariationSettings = "'FILL' 1";
+          }
+
+          btn.appendChild(labelSpan);
+          btn.appendChild(iconSpan);
+
+          btn.addEventListener('click', function () {
+            pendingValue = opt.value;
+            renderPrefOptions(cfg, pendingValue);
+          });
+
+          sheetOptions.appendChild(btn);
+        });
+      }
+
+      function openPrefSheet(key) {
+        var cfg = prefConfigs[key];
+        if (!cfg) return;
+        activeSheetKey = key;
+        var currentVal = document.getElementById(cfg.targetId).textContent.trim();
+        pendingValue = currentVal;
+        sheetTitle.textContent = cfg.title;
+        sheetDesc.hidden = true;
+        sheetOptions.hidden = false;
+        sheetActions.hidden = false;
+        sheetSaveBtn.className = 'min-h-12 px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-sm';
+        sheetSaveBtn.querySelector('span').textContent = 'Guardar cambios';
+        renderPrefOptions(cfg, currentVal);
+        backdrop.hidden = false;
+      }
+
+      document.querySelectorAll('.pref-row').forEach(function (row) {
+        row.addEventListener('click', function () {
+          openPrefSheet(row.getAttribute('data-pref-key'));
+        });
+      });
+
+      document.getElementById('time-row-btn').addEventListener('click', function () {
+        openPrefSheet('time');
+      });
+
+      document.querySelectorAll('.info-row').forEach(function (row) {
+        row.addEventListener('click', function () {
+          var cfg = infoConfigs[row.getAttribute('data-info-key')];
+          if (!cfg) return;
+          activeSheetKey = 'info';
+          sheetTitle.textContent = cfg.title;
+          sheetDesc.textContent = cfg.body;
+          sheetDesc.hidden = false;
+          sheetOptions.innerHTML = '';
+          sheetOptions.hidden = true;
+          sheetActions.hidden = true;
+          backdrop.hidden = false;
+        });
+      });
+
+      document.getElementById('logout-btn').addEventListener('click', function () {
+        activeSheetKey = 'logout';
+        sheetTitle.textContent = 'Cerrar sesión';
+        sheetDesc.textContent = 'Podés volver a entrar cuando quieras. Tus preferencias quedan guardadas en este dispositivo.';
+        sheetDesc.hidden = false;
+        sheetOptions.innerHTML = '';
+        sheetOptions.hidden = true;
+        sheetActions.hidden = false;
+        sheetSaveBtn.className = 'min-h-12 px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-sm';
+        sheetSaveBtn.querySelector('span').textContent = 'Cerrar sesión';
+        backdrop.hidden = false;
+      });
+
+      document.getElementById('delete-account-btn').addEventListener('click', function () {
+        activeSheetKey = 'delete';
+        sheetTitle.textContent = 'Eliminar mi cuenta';
+        sheetDesc.textContent = 'Esta acción borra tus datos personales y preferencias de entrenamiento de forma permanente. ¿Querés continuar?';
+        sheetDesc.hidden = false;
+        sheetOptions.innerHTML = '';
+        sheetOptions.hidden = true;
+        sheetActions.hidden = false;
+        sheetSaveBtn.className = 'min-h-12 px-gutter-md rounded-full bg-error text-on-error font-label text-label-sm';
+        sheetSaveBtn.querySelector('span').textContent = 'Eliminar cuenta';
+        backdrop.hidden = false;
+      });
+
+      sheetSaveBtn.addEventListener('click', function () {
+        if (activeSheetKey && prefConfigs[activeSheetKey]) {
+          var cfg = prefConfigs[activeSheetKey];
+          document.getElementById(cfg.targetId).textContent = pendingValue;
+          if (cfg.secondaryId) {
+            document.getElementById(cfg.secondaryId).textContent = pendingValue;
+          }
+          closeSheet();
+          showToast('Cambios guardados');
+          return;
+        }
+        if (activeSheetKey === 'logout') {
+          closeSheet();
+          showToast('Sesión cerrada');
+          return;
+        }
+        if (activeSheetKey === 'delete') {
+          closeSheet();
+          showToast('Cuenta eliminada');
+        }
+      });
+
+      sheetCancelBtn.addEventListener('click', closeSheet);
+      document.getElementById('sheet-close-btn').addEventListener('click', closeSheet);
+      backdrop.addEventListener('click', function (e) {
+        if (e.target === backdrop) { closeSheet(); }
+      });
+    })();
+  </script>
+
+
+</body></html>

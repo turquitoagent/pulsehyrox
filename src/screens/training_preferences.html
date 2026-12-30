@@ -1,0 +1,283 @@
+<!DOCTYPE html><html lang="es-AR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — Entrená a tu manera</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#B9E82E',
+        'on-primary': '#3E5200',
+        'primary-container': '#A1CE03',
+        'on-primary-container': '#304000',
+        'secondary': '#EAE957',
+        'on-secondary': '#555500',
+        'secondary-container': '#626200',
+        'on-secondary-container': '#FFFE7F',
+        'tertiary': '#FFEFA0',
+        'on-tertiary': '#655800',
+        'error': '#FF7351',
+        'on-error': '#450900',
+        'background': '#0D0F0C',
+        'on-background': '#FDFCF7',
+        'surface': '#0D0F0C',
+        'surface-dim': '#0D0F0C',
+        'surface-bright': '#2A2D28',
+        'surface-container-lowest': '#000000',
+        'surface-container-low': '#121411',
+        'surface-container': '#181A17',
+        'surface-container-high': '#1E201C',
+        'surface-container-highest': '#242722',
+        'on-surface': '#FDFCF7',
+        'surface-variant': '#242722',
+        'on-surface-variant': '#ABABA7',
+        'outline': '#757672',
+        'outline-variant': '#474845',
+        'inverse-surface': '#FAFAF4',
+        'inverse-on-surface': '#545652',
+        'inverse-primary': '#4F6700',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Racing Sans One"', 'sans-serif'],
+        'headline': ['"Racing Sans One"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Header & Step Progress -->
+    <header class="px-page-margin pt-gutter-lg pb-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <a href="../onboarding-experience/OnboardingExperience.html" aria-label="Volver" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container-high border border-outline-variant text-on-surface transition-colors duration-state-change hover:bg-surface-bright">
+            <span class="material-symbols-outlined">arrow_back</span>
+          </a>
+          <div class="flex items-center gap-gutter-sm">
+            <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface-container border border-outline-variant text-primary">
+              <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <path d="M7.5 8.5L5.5 5C4.5 7.5 4.2 10.5 5.2 13.5C6.2 16.8 8.8 19 12 19C15.2 19 17.8 16.8 18.8 13.5C19.8 10.5 19.5 7.5 18.5 5L16.5 8.5C15.1 7.8 13.6 7.5 12 7.5C10.4 7.5 8.9 7.8 7.5 8.5Z"></path>
+                <circle cx="9.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+                <circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+                <path d="M10.8 15L12 16.2L13.2 15"></path>
+              </svg>
+            </span>
+            <span data-design-text-token="headline-md" class="font-headline text-headline-md tracking-tight text-on-surface">PULSE</span>
+          </div>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">Paso 3 de 4</span>
+      </div>
+      <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+        <div class="h-full w-3/4 rounded-full bg-primary"></div>
+      </div>
+    </header>
+
+    <!-- Main Preferences -->
+    <main class="px-page-margin flex flex-col gap-gutter-lg">
+      <section class="flex flex-col gap-gutter-xs">
+        <h1 data-design-text-token="display-lg-mobile" class="font-display text-display-lg-mobile text-on-surface text-balance">Entrená a tu manera</h1>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant text-pretty">Son tus preferencias iniciales, con límites seguros para tu edad. Podés cambiarlas cuando quieras.</p>
+      </section>
+
+      <!-- 100% Bodyweight Info Banner -->
+      <section class="p-gutter-md rounded-md bg-primary/10 border border-primary/30 flex items-center gap-gutter-sm">
+        <span class="material-symbols-outlined text-primary shrink-0">park</span>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface">100% peso corporal. Entrená donde quieras, sin equipamiento.</p>
+      </section>
+
+      <!-- Default Running Distance -->
+      <section class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Distancia base de carrera</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Hasta 3 km</span>
+        </div>
+        <div class="grid grid-cols-4 gap-gutter-sm" data-group="dist">
+          <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm tabular-nums">1 km</button>
+          <button type="button" aria-pressed="true" class="pref-chip min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm tabular-nums">1.5 km</button>
+          <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm tabular-nums">2 km</button>
+          <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm tabular-nums">3 km</button>
+        </div>
+      </section>
+
+      <!-- Default Stations & Duration -->
+      <section class="grid grid-cols-2 gap-gutter-sm items-stretch">
+        <div class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">ESTACIONES</span>
+          <div class="grid grid-cols-4 gap-gutter-xs" data-group="stations">
+            <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high text-on-surface font-label text-label-sm tabular-nums">3</button>
+            <button type="button" aria-pressed="true" class="pref-chip min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm tabular-nums">4</button>
+            <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high text-on-surface font-label text-label-sm tabular-nums">5</button>
+            <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high text-on-surface font-label text-label-sm tabular-nums">6</button>
+          </div>
+        </div>
+        <div class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm h-full">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">DURACIÓN</span>
+          <div class="grid grid-cols-2 gap-gutter-xs" data-group="dur">
+            <button type="button" aria-pressed="true" class="pref-chip min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm tabular-nums">20 min</button>
+            <button type="button" aria-pressed="false" class="pref-chip min-h-12 rounded-sm bg-surface-container-high text-on-surface font-label text-label-sm tabular-nums">30 min</button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Preferred Body Focus -->
+      <section class="flex flex-col gap-gutter-sm">
+        <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Enfoque corporal preferido</span>
+        <div class="flex flex-wrap gap-gutter-sm" data-group="focus">
+          <button type="button" aria-pressed="true" class="pref-pill min-h-12 px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-sm">Full body</button>
+          <button type="button" aria-pressed="false" class="pref-pill min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">Piernas</button>
+          <button type="button" aria-pressed="false" class="pref-pill min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">Core</button>
+          <button type="button" aria-pressed="false" class="pref-pill min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">Tren superior</button>
+          <button type="button" aria-pressed="false" class="pref-pill min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">Cardio</button>
+          <button type="button" aria-pressed="false" class="pref-pill min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm">Movilidad</button>
+        </div>
+      </section>
+
+      <!-- Toggles: Low impact, Standing-only, Run+Walk -->
+      <section class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm">
+        <label class="flex items-center justify-between gap-gutter-md min-h-12 cursor-pointer">
+          <div class="flex flex-col">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Prefiero ejercicios de pie</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sin apoyar manos ni rodillas en el suelo</span>
+          </div>
+          <input type="checkbox" class="w-5 h-5 rounded-sm bg-surface-container-high border-outline-variant text-primary focus:ring-0">
+        </label>
+
+        <label class="flex items-center justify-between gap-gutter-md min-h-12 cursor-pointer border-t border-outline-variant pt-gutter-sm">
+          <div class="flex flex-col">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Opciones de bajo impacto</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Movimientos controlados sin saltos</span>
+          </div>
+          <input type="checkbox" checked class="w-5 h-5 rounded-sm bg-surface-container-high border-outline-variant text-primary focus:ring-0">
+        </label>
+
+        <label class="flex items-center justify-between gap-gutter-md min-h-12 cursor-pointer border-t border-outline-variant pt-gutter-sm">
+          <div class="flex flex-col">
+            <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Alternar trote y caminata</span>
+            <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Incluir pausas caminando en los tramos</span>
+          </div>
+          <input type="checkbox" checked class="w-5 h-5 rounded-sm bg-surface-container-high border-outline-variant text-primary focus:ring-0">
+        </label>
+      </section>
+
+      <!-- Flexible Training Days -->
+      <section class="flex flex-col gap-gutter-sm">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="title-md" class="font-title text-title-md text-on-surface">Días flexibles</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Sin obligación</span>
+        </div>
+        <div class="grid grid-cols-7 gap-gutter-xs">
+          <button type="button" aria-pressed="true" class="day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm">L</button>
+          <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm">M</button>
+          <button type="button" aria-pressed="true" class="day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm">X</button>
+          <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm">J</button>
+          <button type="button" aria-pressed="true" class="day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm">V</button>
+          <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm">S</button>
+          <button type="button" aria-pressed="false" class="day-btn min-h-12 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm">D</button>
+        </div>
+      </section>
+    </main>
+
+    <!-- Bottom CTA -->
+    <footer class="px-page-margin pt-gutter-xl">
+      <a href="../onboarding-motivation/OnboardingMotivation.html" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-14 px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change active:scale-95 hover:bg-primary-container">
+        <span data-design-text-token="label-lg">Guardar preferencias</span>
+      </a>
+    </footer>
+
+  </div>
+
+  <script>
+    (function () {
+      document.querySelectorAll('[data-group]').forEach(function (group) {
+        group.querySelectorAll('button').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var isPill = btn.classList.contains('pref-pill');
+            group.querySelectorAll('button').forEach(function (b) {
+              b.setAttribute('aria-pressed', 'false');
+              b.className = isPill
+                ? 'pref-pill min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm'
+                : 'pref-chip min-h-12 rounded-sm bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm tabular-nums';
+            });
+            btn.setAttribute('aria-pressed', 'true');
+            btn.className = isPill
+              ? 'pref-pill min-h-12 px-gutter-md rounded-full bg-primary text-on-primary font-label text-label-sm'
+              : 'pref-chip min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm tabular-nums';
+          });
+        });
+      });
+
+      document.querySelectorAll('.day-btn').forEach(function (btn) {
+        btn.addEventListener('click', function () {
+          var active = btn.getAttribute('aria-pressed') === 'true';
+          btn.setAttribute('aria-pressed', active ? 'false' : 'true');
+          btn.className = active
+            ? 'day-btn min-h-12 rounded-sm bg-surface-container border border-outline-variant text-on-surface font-label text-label-sm'
+            : 'day-btn min-h-12 rounded-sm bg-primary text-on-primary font-label text-label-sm';
+        });
+      });
+    })();
+  </script>
+
+
+</body></html>

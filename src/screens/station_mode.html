@@ -1,0 +1,289 @@
+<!DOCTYPE html><html lang="es-AR"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>PULSE — Estación 01</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#B9E82E',
+        'on-primary': '#3E5200',
+        'primary-container': '#A1CE03',
+        'on-primary-container': '#304000',
+        'secondary': '#EAE957',
+        'on-secondary': '#555500',
+        'secondary-container': '#626200',
+        'on-secondary-container': '#FFFE7F',
+        'tertiary': '#FFEFA0',
+        'on-tertiary': '#655800',
+        'error': '#FF7351',
+        'on-error': '#450900',
+        'background': '#0D0F0C',
+        'on-background': '#FDFCF7',
+        'surface': '#0D0F0C',
+        'surface-dim': '#0D0F0C',
+        'surface-bright': '#2A2D28',
+        'surface-container-lowest': '#000000',
+        'surface-container-low': '#121411',
+        'surface-container': '#181A17',
+        'surface-container-high': '#1E201C',
+        'surface-container-highest': '#242722',
+        'on-surface': '#FDFCF7',
+        'surface-variant': '#242722',
+        'on-surface-variant': '#ABABA7',
+        'outline': '#757672',
+        'outline-variant': '#474845',
+        'inverse-surface': '#FAFAF4',
+        'inverse-on-surface': '#545652',
+        'inverse-primary': '#4F6700',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '20px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Racing Sans One"', 'sans-serif'],
+        'headline': ['"Racing Sans One"', 'sans-serif'],
+        'title': ['"Lexend"', 'sans-serif'],
+        'body': ['"Lexend"', 'sans-serif'],
+        'label': ['"Lexend"', 'sans-serif'],
+        'mono': ['"Source Code Pro"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['44px', { lineHeight: '48px', letterSpacing: '-0.5px', fontWeight: '400' }],
+        'display-lg-mobile': ['32px', { lineHeight: '36px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg': ['36px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['22px', { lineHeight: '28px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['15px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.3px', fontWeight: '500' }],
+        'mono-lg': ['28px', { lineHeight: '32px', letterSpacing: '-0.5px', fontWeight: '700' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '220ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Racing+Sans+One&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Source+Code+Pro:wght@700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface antialiased selection:bg-primary selection:text-on-primary">
+  <div class="min-h-[884px] w-full max-w-[390px] mx-auto bg-surface flex flex-col justify-between pb-gutter-xl" data-stitch-vh="min-h-[884px]===min-h-screen">
+
+    <!-- Top Active Bar & Overall Progress -->
+    <header class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-md">
+      <div class="flex items-center justify-between">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="inline-flex items-center justify-center w-9 h-9 rounded-sm bg-surface-container border border-outline-variant text-primary">
+            <svg class="w-6 h-6" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M7.5 8.5L5.5 5C4.5 7.5 4.2 10.5 5.2 13.5C6.2 16.8 8.8 19 12 19C15.2 19 17.8 16.8 18.8 13.5C19.8 10.5 19.5 7.5 18.5 5L16.5 8.5C15.1 7.8 13.6 7.5 12 7.5C10.4 7.5 8.9 7.8 7.5 8.5Z"></path>
+              <circle cx="9.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+              <circle cx="14.5" cy="12" r="1" fill="currentColor" stroke="none"></circle>
+              <path d="M10.8 15L12 16.2L13.2 15"></path>
+            </svg>
+          </span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant text-primary">Estación 01 de 04</span>
+        </div>
+        <button id="pause-btn" type="button" aria-label="Pausar estación" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-md rounded-full bg-surface-container-high border border-outline-variant text-on-surface font-label text-label-sm transition-colors duration-state-change hover:bg-surface-bright">
+          <span id="pause-icon" class="material-symbols-outlined">pause</span>
+          <span id="pause-label" data-design-text-token="label-sm">Pausar</span>
+        </button>
+      </div>
+
+      <!-- Overall Progress Bar -->
+      <div class="flex flex-col gap-gutter-xs">
+        <div class="flex items-center justify-between">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">Progreso total</span>
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums">25%</span>
+        </div>
+        <div class="w-full h-2 rounded-full bg-surface-container-high overflow-hidden">
+          <div class="h-full w-1/4 rounded-full bg-primary"></div>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Station Content -->
+    <main class="px-page-margin pt-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Exercise Title & Body Area -->
+      <section class="flex items-center justify-between gap-gutter-md">
+        <h1 id="exercise-name" data-design-text-token="headline-lg-mobile" class="font-headline text-headline-lg-mobile text-on-surface">Sentadillas</h1>
+        <span id="body-area" data-design-text-token="label-sm" class="font-label text-label-sm px-gutter-md py-gutter-xs rounded-full bg-primary/10 text-primary border border-primary/30 shrink-0">Piernas</span>
+      </section>
+
+      <!-- Large Exercise Demonstration Area (looping-video / animation ready) -->
+      <section data-media-slot="exercise-demo" class="relative w-full h-48 rounded-lg bg-surface-container border border-outline-variant flex items-center justify-center overflow-hidden" aria-label="Demostración de postura del ejercicio">
+        <span data-design-text-token="label-sm" class="absolute top-gutter-sm left-gutter-sm px-gutter-sm py-gutter-xs rounded-full bg-surface-container-high border border-outline-variant font-label text-label-sm text-on-surface-variant inline-flex items-center gap-gutter-xs">
+          <span class="material-symbols-outlined text-primary">loop</span>
+          <span>Postura guía</span>
+        </span>
+        <!-- Neutral biomechanical posture vector illustration -->
+        <svg class="w-36 h-36 text-on-surface" viewBox="0 0 120 120" fill="none" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <!-- Ground line -->
+          <line x1="20" y1="104" x2="100" y2="104" stroke="#474845" stroke-width="2"></line>
+          <!-- Head -->
+          <circle cx="58" cy="28" r="8" stroke="#FDFCF7"></circle>
+          <!-- Torso leaning slightly forward with neutral spine -->
+          <line x1="58" y1="36" x2="46" y2="68" stroke="#FDFCF7"></line>
+          <!-- Arms forward for balance -->
+          <line x1="55" y1="42" x2="82" y2="44" stroke="#B9E82E"></line>
+          <!-- Thighs parallel -->
+          <line x1="46" y1="68" x2="72" y2="70" stroke="#B9E82E"></line>
+          <!-- Shins -->
+          <line x1="72" y1="70" x2="68" y2="102" stroke="#FDFCF7"></line>
+          <!-- Foot -->
+          <line x1="68" y1="102" x2="78" y2="102" stroke="#FDFCF7"></line>
+          <!-- Alignment guide arc -->
+          <path d="M40 60 Q36 74 44 82" stroke="#B9E82E" stroke-width="2" stroke-dasharray="4 4"></path>
+        </svg>
+      </section>
+
+      <!-- Large Repetition Counter -->
+      <section class="p-gutter-md rounded-md bg-surface-container-high border border-outline-variant flex items-center justify-between gap-gutter-md">
+        <div class="flex flex-col">
+          <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface-variant">OBJETIVO</span>
+          <div class="flex items-baseline gap-gutter-xs">
+            <span id="rep-count" data-design-text-token="mono-lg" class="font-mono text-mono-lg text-primary tabular-nums">10</span>
+            <span id="rep-unit" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">repeticiones</span>
+          </div>
+        </div>
+        <div class="flex items-center gap-gutter-sm">
+          <button id="rep-minus" type="button" aria-label="Restar" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border border-outline-variant text-on-surface transition-colors duration-state-change hover:bg-surface-bright">
+            <span class="material-symbols-outlined">remove</span>
+          </button>
+          <button id="rep-plus" type="button" aria-label="Sumar" class="inline-flex items-center justify-center w-12 h-12 rounded-full bg-surface-container border border-outline-variant text-primary transition-colors duration-state-change hover:bg-surface-bright">
+            <span class="material-symbols-outlined">add</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Two Short Technique Instructions -->
+      <section class="p-gutter-md rounded-md bg-surface-container border border-outline-variant flex flex-col gap-gutter-sm" aria-label="Indicaciones técnicas">
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary shrink-0">check_small</span>
+          <p id="tip-1" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Espalda neutra y mirada al frente.</p>
+        </div>
+        <div class="flex items-start gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary shrink-0">check_small</span>
+          <p id="tip-2" data-design-text-token="body-md" class="font-body text-body-md text-on-surface">Bajá controlando las rodillas alineadas.</p>
+        </div>
+      </section>
+
+      <!-- Next Running Interval Preview -->
+      <section class="p-gutter-md rounded-md bg-surface-container-low border border-outline-variant flex items-center justify-between gap-gutter-md">
+        <div class="flex items-center gap-gutter-sm">
+          <span class="material-symbols-outlined text-primary">directions_run</span>
+          <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Próximo tramo: Trote o caminata</span>
+        </div>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary tabular-nums shrink-0">500 m</span>
+      </section>
+
+      <!-- Action Buttons -->
+      <section class="flex flex-col gap-gutter-sm pt-gutter-xs">
+        <a href="../recovery-mode/RecoveryMode.html" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="w-full inline-flex items-center justify-center gap-gutter-sm min-h-14 px-gutter-xl py-gutter-md rounded-full bg-primary text-on-primary font-label text-label-lg transition-transform duration-state-change active:scale-95 hover:bg-primary-container">
+          <span class="material-symbols-outlined" aria-hidden="true">check_circle</span>
+          <span data-design-text-token="label-lg">Completar estación</span>
+        </a>
+
+        <div class="grid grid-cols-2 gap-gutter-sm">
+          <button id="swap-ex-btn" type="button" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-md rounded-full bg-surface-container text-on-surface border border-outline-variant font-label text-label-sm transition-colors duration-state-change hover:bg-surface-bright">
+            <span class="material-symbols-outlined">swap_horiz</span>
+            <span data-design-text-token="label-sm">Cambiar ejercicio</span>
+          </button>
+          <a href="../recovery-mode/RecoveryMode.html" class="inline-flex items-center justify-center gap-gutter-xs min-h-12 px-gutter-md rounded-full bg-surface-container text-on-surface-variant border border-outline-variant font-label text-label-sm transition-colors duration-state-change hover:text-on-surface">
+            <span class="material-symbols-outlined">skip_next</span>
+            <span data-design-text-token="label-sm">Saltar estación</span>
+          </a>
+        </div>
+      </section>
+
+    </main>
+
+  </div>
+
+  <script>
+    (function () {
+      var val = 10;
+      var step = 1;
+      var exercises = [
+        { name: 'Sentadillas controladas', area: 'Piernas', count: 10, unit: 'repeticiones', step: 1, tip1: 'Espalda neutra y mirada al frente.', tip2: 'Bajá controlando las rodillas alineadas.' },
+        { name: 'Cruces de pie', area: 'Coordinación', count: 30, unit: 'segundos', step: 5, tip1: 'Llevá rodilla hacia el codo contrario de pie.', tip2: 'Mantené el ritmo fluido y el abdomen firme.' },
+        { name: 'Estocadas hacia atrás', area: 'Piernas', count: 10, unit: 'repeticiones', step: 1, tip1: 'Paso controlado hacia atrás sin golpear la rodilla.', tip2: 'Torso erguido y peso repartido en ambos pies.' },
+        { name: 'Step jacks', area: 'Cardio', count: 30, unit: 'segundos', step: 5, tip1: 'Abrí un pie por vez hacia el costado elevando brazos.', tip2: 'Movete a tu ritmo sin necesidad de saltar.' },
+        { name: 'Movilidad de cadera', area: 'Movilidad', count: 30, unit: 'segundos', step: 5, tip1: 'Círculos amplios y suaves de pie.', tip2: 'Respirá profundo acompañando cada movimiento.' }
+      ];
+      var exIdx = 0;
+      var paused = false;
+
+      document.getElementById('rep-minus').addEventListener('click', function () {
+        if (val > step) {
+          val -= step;
+          document.getElementById('rep-count').textContent = val;
+        }
+      });
+
+      document.getElementById('rep-plus').addEventListener('click', function () {
+        val += step;
+        document.getElementById('rep-count').textContent = val;
+      });
+
+      document.getElementById('swap-ex-btn').addEventListener('click', function () {
+        exIdx = (exIdx + 1) % exercises.length;
+        var ex = exercises[exIdx];
+        val = ex.count;
+        step = ex.step;
+        document.getElementById('exercise-name').textContent = ex.name;
+        document.getElementById('body-area').textContent = ex.area;
+        document.getElementById('rep-count').textContent = ex.count;
+        document.getElementById('rep-unit').textContent = ex.unit;
+        document.getElementById('tip-1').textContent = ex.tip1;
+        document.getElementById('tip-2').textContent = ex.tip2;
+      });
+
+      document.getElementById('pause-btn').addEventListener('click', function () {
+        paused = !paused;
+        document.getElementById('pause-icon').textContent = paused ? 'play_arrow' : 'pause';
+        document.getElementById('pause-label').textContent = paused ? 'Reanudar' : 'Pausar';
+      });
+    })();
+  </script>
+
+
+</body></html>
